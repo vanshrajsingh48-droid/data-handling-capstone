@@ -1,0 +1,4 @@
+experiment,num_input_cols,accuracy,precision,recall,f1
+Exp1_Baseline_LogReg,3,0.7436,0.0,0.0,0.0
+Exp2_Engineered_LogReg,7,0.6923,0.25,0.1,0.1429
+Exp3_Engineered_DecisionTree,7,0.7436,0.5,0.1,0.1667
